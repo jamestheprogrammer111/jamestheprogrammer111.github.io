@@ -185,3 +185,10 @@ figure label {
   .container {background: rgb(244, 6, 180);}
 }
 
+.form-example {
+  border-style: hidden;
+  padding: 5px;
+  color: purple;
+
+}
+
