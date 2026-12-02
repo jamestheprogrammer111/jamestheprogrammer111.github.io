@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta charset="UTF-8">
+  <meta name="viewpoer" content="width=device-width, initial-scale=1.0">
+
+<head>
+  <title>Homepage</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="icon" href="carLogo.svg">
+  <script src="/javascript/contact.js"></script>
+</head>
+
+
+<body>
+
+<h1>Homepage <img src="carLogo.svg" alt="The main logo of the website" class="logo"> </h1>
+
+<nav>
+  <ul class="navBar">
+      <li>
+        <a tabindex="0" href="index.html " title="A navigation link that goes to the main page"> Homepage</a>
+      </li>
+      <li>
+        <a tabindex="0" href="about.html" title="A navigation link that goes to the about page"> About page</a>
+      </li>
+  </ul>
+</nav>
+  
+<main>
+  <h2>Contact Page</h2>
+  <h3>Below is the contact form</h3>
+
+  <form name="inquiryForm" action="" method="get" onsubmit="validateForm()" class="form-example">
+  <div class="form-example">
+    <label for="name">First name: </label>
+    <input type="text" name="name" id="name" required />
+  </div>
+    <div class="form-example">
+    <label for="name">Last name: </label>
+    <input type="text" name="LastName" id="LastName" required />
+  </div>
+  <div class="form-example">
+    <label for="email">Email address: </label>
+    <input type="email" name="email" id="email" required />
+  </div>
+    <div class="form-example">
+    <label for="dropdown">Reason for inquiry: </label>
+    <select id="inquery" name="inquery">
+  <option value="volvo">General</option>
+  <option value="saab">Feedback</option>
+  <option value="fiat">Technical Support</option>
+</select>
+  </div>
+    </div>
+    <div class="form-example">
+    <label for="name">Message: </label>
+          <textarea id="opinion" name="opinion" rows="4" cols="20" maxlength="50">Type your message here</textarea>
+  </div>
+  <div class="form-example">
+    <input type="submit" value="Submit form" />
+  </div>
+</form>
+
+
+
+
+
+
+</main>
+
+<address>
+  <a href="mailto:jim@example.com">johnyoreilly@nonexistent.ie</a><br />
+  <a href="tel:+0000000">+1 (415) 000‑0000</a>
+</address>
+
+
+</body>
+</html>

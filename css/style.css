@@ -155,7 +155,7 @@ figure {
   font-size: 24px;
 }
 
-label {
+figure label {
   background-color: red;
   animation-name: LabelAnimation;
   animation-duration: 4s;
